@@ -1,178 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Park City</title>
-    <meta charset="UTF-8">
-    <style>
-        body {
-            background-color: hsl(210, 69%, 81%);
-            border: solid 7px rgb(247, 248, 185);
-            font-family: Georgia, 'Times New Roman', Times, serif;
-            margin: 0% auto;
-            padding: 2.5%;
-            color:rgb(253, 240, 167)
-        }
+  <title>Park City</title>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      background-color: hsl(210, 69%, 81%);
+      border: solid 7px rgb(247, 248, 185);
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      margin: 0 auto;
+      padding: 2.5%;
+      color: #1a2a3a; 
+    }
 
-        h1 {
-            text-align: center;
-        }
+    h1 {
+      text-align: center;
+    }
 
-        .parkcity1 {
-            width: 300px;
-            
-        }
+    .parkcity1 { 
+        width: 300px; 
+      }
+    .parkcity2 { 
+        width: 299px; 
+      }
+    .parkcity3 { 
+        width: 220px;
+      }
+    .list { 
+        display: block;
+      }
 
-        .parkcity2 {
-            width: 299px;
-        }
+    #hoversection {
+      margin-top: 30px;
+      margin-bottom: 30px;
+    }
 
-        .parkcity3 {
-            width:220px;
-        }
+    #hoverimage { 
+        width: 200px; 
+      }
 
-        .list {
-            display: block;
-        }
+    #grid-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;<!-- testing -->
+      grid-gap: 10px;
+    }
 
-        #hoversection {
-            margin-top: 30px;
-            margin-bottom: 30px;
-        }
-
-        #hoverimage {
-            width: 200px
-        }
-
-        #grid-wrapper {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            grid-gap: 10px;
-        }
-
-        .parkcity, .parki {
-            width: 100%;
-            margin: 10px;
-            padding: 2.5
-        }
-
-        button {
-            margin-top: 25px;
-            padding: 15px;
-        }
-        </style>
+    .parkcity, .parki {
+      width: 100%;
+      margin: 10px;
+      padding: 2.5%; 
+    }
 
     
+    #extra {
+      display: none;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 15px;
+      
+    }
+  	</style>
+    
+    
 </head>
-<h1>Park City, Utah</h1>
-<body>
- 
- <p> Park City is a beatiful place to visit especially in the winter. In the winter the snow pulls the city together. Theres manythings you can do in Park City. You can eat carmel apples in a very famouse pretty store called Rock Mountain Chocolate Factory. Park City is famouse because of the fact that the 2002 Olympics was held there. Skiing is a very famouse activity to do in park city. Thats why you should visit park city.  </p>
- <ul class="list"></ul> 
+<body> 
+
+  <h1>Park City, Utah</h1>
+<h2><em>Some things to do in <a href="https://www.visitparkcity.com/" target="_blank">Park City</a></em></h2>
+
+  <p>
+    Park City is a beautiful place to visit, especially in the winter. In the winter, the snow pulls the city together. There are many things you can do in Park City. You can eat caramel apples in a very famous, pretty store called Rocky Mountain Chocolate Factory. Park City is famous because the 2002 Olympics were held there. Skiing is a very famous activity to do in Park City. That's why you should visit Park City.
+  </p>
+
+   
+  <ul class="list">
     <li>Pretty stores</li>
-    <li>Skiing is famouse because 2002 Olyumpics was held there.</li>
-    <li>beatiful in the winter</li>
-    <li>Pretty lights where you can take picture with freinds and family.</li>
- </ul>
- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeOLy9AG3mlEk4O5FFWMlvZePVCMBt-ruCCCSkCAa9bg&s=10" 
- alt="Park City" 
- class="parkcity1">
- <img src ="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQodA9CBW3n_5ff--DRWr8y_li2xWb5C5d2OZ6OLbD5zA&s=10"
- alt="Park City"
- class="parkcity2"
->
- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfQGB9cy8RMSVJL1I4vUudxpKqaeddw84ffDuBrp1lzA&s=10"
- alt="Park City"
- class="parkcity3"
->   
- <div id="hoversection">
-        <img id="hoverimage"
-        src="https://i.pinimg.com/originals/49/5c/0f/495c0fce301b8b41956f78ef33122c9c.jpg"
-        alt="vinyl record"
-        onmouseover="rotate()"
-        onmouseout="rotateback()">
-        <p>First image from dreamstime. Second image from: Pinterest</p>
+    <li>Skiing is famous because the 2002 Olympics were held there.</li>
+    <li>Beautiful in the winter</li>
+    <li>Pretty lights where you can take pictures with friends and family.</li>
+  </ul>
 
-    </div>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeOLy9AG3mlEk4O5FFWMlvZePVCMBt-ruCCCSkCAa9bg&s=10" 
+       alt="Park City" 
+       class="parkcity1">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQodA9CBW3n_5ff--DRWr8y_li2xWb5C5d2OZ6OLbD5zA&s=10" 
+       alt="Park City" 
+       class="parkcity2">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfQGB9cy8RMSVJL1I4vUudxpKqaeddw84ffDuBrp1lzA&s=10" 
+       alt="Park City" 
+       class="parkcity3">
 
-    <div id="grid-wrapper">
+  <div id="hoversection">
+      
+    <img id="hoverimage" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcVzYSpbamp6p6Z5IB5mDguMoHMSENBP4cFNhc5bH6mw&s=10" alt="Skiing in Park City" onmouseover="rotate()" onmouseout="rotateback()">
+      
+    <p>By Tom Kelly From Ski Utah</p>
+      
+  </div> 
 
-        <img class="music"
-        src="https://freesvg.org/img/vinyl-plokstele.png"
-        alt="red cd">
+  <div id="extra">
+      
+    <h2>Park City in the summer</h2>
+      
+    <p>
+      Even though Park City is beautiful in the winter, it is also very beautiful in the summer. In Park City, you can go along these long trails and feel the fresh air.
+    </p>
+      
+    <img class="music1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhfkvaPLLtmVdUZ0TO2BY4QfHdxvfiYK29pG-oPXE6Xg&s=10" alt="Park City summer">
+   
+      <p>Image from: Pinterest</p>
+      
+  </div>
 
-        <img class="musi"
-        src="https://upload.wikimedia.org/wikipedia/commons/1/11/Vinyl_record_orange.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
-        alt="orange cd">
+  <button onclick="showhide()" id="text">Show More</button>
 
-    </div>
+  <script>
+      
+    let images = [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcVzYSpbamp6p6Z5IB5mDguMoHMSENBP4cFNhc5bH6mw&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrCGmWvf1ZXdJhzBTFwGvbAOxOc1X6Vp4mRLDdHCOQaw&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHjQ5neB4SS4snAWVFDO4bEVY3Gu5T-39xYqpXD-a1gA&s=10"
+    ];
+      
+    let currentimage = 0;
 
-    <div id="extra">
+    function rotate() {
+      currentimage = 1;
+      document.getElementById("hoverimage").src = images[currentimage];
+    }
 
-        <h2>Why music makes me happy</h2>
+    function rotateback() {
+      currentimage = 0;
+      document.getElementById("hoverimage").src = images[currentimage];
+    }
 
-        <p>
-            Music is something that I can listen to whenever I want. It helps me relax and makes me feel better when I have had a long day. I like how there are so many different songs and genres to choose from and everyone can find something they enjoy.
-        </p>
-
-        <img class="music1"
-        src="https://i.pinimg.com/736x/1b/92/09/1b9209166573ea3753ae633a1fec37e9.jpg"
-        alt="music">
-        <p>Image from: Pinterest</p>
-
-    </div>
-
-
-    <button onclick="showhide()" id="text">Show More</button>
-
-
-    <script>
-
-        let images = [
-            "https://i.pinimg.com/originals/49/5c/0f/495c0fce301b8b41956f78ef33122c9c.jpg",
-            "https://thumbs.dreamstime.com/b/timeless-classic-vinyl-record-featuring-striking-red-center-label-high-quality-image-vintage-black-perfect-music-402981046.jpg"
-        ]
-
-        let currentimage = 0
-
-        function rotate() {
-            currentimage = 1
-            document.getElementById("hoverimage").src = images[currentimage]
-        }
-
-        function rotateback() {
-            currentimage = 0
-            document.getElementById("hoverimage").src = images[currentimage]
-        }
-
-        function showhide() {
-
-            let item = document.getElementById("extra")
-
-            if (item.style.display == "block") {
-
-                item.style.display = "none"
-
-                document.getElementById("text").innerHTML = "Show More"
-
-            }
-
-            else {
-
-                item.style.display = "block"
-
-                document.getElementById("text").innerHTML = "Show Less"
-
-            }
-
-        }
-
-    </script>
+    function showhide() {
+        
+      let item = document.getElementById("extra");
+        
+      if (item.style.display === "block") {
+          
+        item.style.display = "none";
+          
+        document.getElementById("text").innerHTML = "Show More";
+      } 
+        else {
+          
+        item.style.display = "block";
+            
+        document.getElementById("text").innerHTML = "Show Less";
+      }
+    }
+  </script>
 
 </body>
-
-</html>
-
-
-
-</body>
-</html>
+</html> 
